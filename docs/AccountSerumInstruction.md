@@ -1,0 +1,22 @@
+# AccountSerumInstruction
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**id** | Option<**i32**> |  | [optional]
+**blocknumber** | Option<**i32**> |  | [optional]
+**transactionhash** | Option<**String**> |  | [optional]
+**market** | Option<[**crate::models::AccountSerumInstructionMarket**](AccountSerumInstruction_market.md)> |  | [optional]
+**owner** | Option<[**crate::models::Address**](Address.md)> |  | [optional]
+**instruction** | Option<**String**> |  | [optional]
+**instructiondata** | Option<[**serde_json::Value**](.md)> |  | [optional]
+**valid** | Option<**bool**> |  | [optional]
+**index** | Option<**i32**> |  | [optional]
+**txindex** | Option<**i32**> |  | [optional]
+**timestamp** | Option<[**crate::models::Timestamp**](Timestamp.md)> |  | [optional]
+**ondemand** | Option<**bool**> |  | [optional]
+
+[[Back to Model list]](../Home.md#documentation-for-models) [[Back to API list]](../Home.md#documentation-for-api-endpoints) [[Back to README]](../Home.md)
+
+
